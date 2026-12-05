@@ -1,6 +1,6 @@
 # ===================== GENIUS KING : CONFIGURATION =====================
 import os
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "COLLE_TON_TOKEN_BOTFATHER_ICI")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "9146320499:AAFruYfDPQmK0Wu1KBNXnzl63EgcIF8jW1w")
 
 # Clés API Google AI Studio (le bot essaie la 1ère, puis passe à la suivante si erreur/quota)
 GEMINI_KEYS = [
@@ -10,18 +10,18 @@ GEMINI_KEYS = [
     os.environ.get("GEMINI_KEY_4", ""),
 ]
 
-ADMIN_ID = int(os.environ.get("ADMIN_ID", "0"))   # TON ID Telegram (envoie /start à @userinfobot pour le connaître) -> illimité + gestion
+ADMIN_ID = int(os.environ.get("ADMIN_ID", "7635385123"))   # TON ID Telegram (envoie /start à @userinfobot pour le connaître) -> illimité + gestion
 
 BOT_NAME = "GENIUS KING"
-CREATOR = os.environ.get("CREATOR", "TON NOM / PSEUDO")
-CHANNEL = os.environ.get("CHANNEL", "@ta_chaine")          # @username de ta chaîne (le bot doit y être admin)
-GROUP = os.environ.get("GROUP", "@ton_groupe")           # @username de ton groupe (le bot doit y être admin)
-CHANNEL_LINK = os.environ.get("CHANNEL_LINK", "https://t.me/ta_chaine")
-GROUP_LINK = os.environ.get("GROUP_LINK", "https://t.me/ton_groupe")
+CREATOR = os.environ.get("CREATOR", "㊡👨‍💻ʕ˖͜͡˖‍𝐌𝐑 𝐊𝐈𝐍𝐆 𝐊𝐀𝐘𝐒𝐄𝐔𝐑🍓𓁛")
+CHANNEL = os.environ.get("CHANNEL", "@PhenixGuy")          # @username de ta chaîne (le bot doit y être admin)
+GROUP = os.environ.get("GROUP", "@phenixchat")           # @username de ton groupe (le bot doit y être admin)
+CHANNEL_LINK = os.environ.get("CHANNEL_LINK", "https://t.me/PhenixGuy")
+GROUP_LINK = os.environ.get("GROUP_LINK", "https://t.me/phenixchat")
 
 # Paiement
 PAY_NUMBER = "+242065311655"
-PAY_NAME = os.environ.get("PAY_NAME", "TON NOM")            # nom du compte Mobile Money
+PAY_NAME = os.environ.get("PAY_NAME", "BERPAUL")            # nom du compte Mobile Money
 
 # Liens Chariow (optionnel) : colle un lien de paiement par offre, sinon laisse ""
 CHARIOW_LINKS = {"1s": "", "2s": "", "3s": "", "1m": "", "2m": "", "3m": ""}
