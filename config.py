@@ -4,10 +4,10 @@ BOT_TOKEN = os.environ.get("BOT_TOKEN", "9146320499:AAFruYfDPQmK0Wu1KBNXnzl63Egc
 
 # Clés API Google AI Studio (le bot essaie la 1ère, puis passe à la suivante si erreur/quota)
 GEMINI_KEYS = [
-    os.environ.get("GEMINI_KEY_1", "COLLE_CLE_API_1_ICI"),
-    os.environ.get("GEMINI_KEY_2", ""),
-    os.environ.get("GEMINI_KEY_3", ""),
-    os.environ.get("GEMINI_KEY_4", ""),
+    os.environ.get("GEMINI_KEY_1", "AQ.Ab8RN6Iiqo6i-S_8KJH-TPpB3txc5vOzftpRGaaC1S4eoCC77g"),
+    os.environ.get("GEMINI_KEY_2", "https://obitotechapis.devs.surf/ai/mixtral"),
+    os.environ.get("GEMINI_KEY_3", "https://obitotechapis.devs.surf/ai/imagine?q=prompt"),
+    os.environ.get("GEMINI_KEY_4", "https://obitotechapis.devs.surf/ai/gpt"),
 ]
 
 ADMIN_ID = int(os.environ.get("ADMIN_ID", "7635385123"))   # TON ID Telegram (envoie /start à @userinfobot pour le connaître) -> illimité + gestion
