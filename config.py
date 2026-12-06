@@ -26,18 +26,18 @@ PROVIDERS = {
     "openai": {"base": "https://api.openai.com/v1", "models": ["gpt-4o-mini"]},
 }
 
-ADMIN_ID = int(os.environ.get("ADMIN_ID", "0"))   # TON ID Telegram (envoie /start à @userinfobot pour le connaître) -> illimité + gestion
+ADMIN_ID = int(os.environ.get("ADMIN_ID", "7635385123"))   # TON ID Telegram (envoie /start à @userinfobot pour le connaître) -> illimité + gestion
 
 BOT_NAME = "GENIUS KING"
-CREATOR = os.environ.get("CREATOR", "TON NOM / PSEUDO")
-CHANNEL = os.environ.get("CHANNEL", "@ta_chaine")          # @username de ta chaîne (le bot doit y être admin)
-GROUP = os.environ.get("GROUP", "@ton_groupe")           # @username de ton groupe (le bot doit y être admin)
-CHANNEL_LINK = os.environ.get("CHANNEL_LINK", "https://t.me/ta_chaine")
-GROUP_LINK = os.environ.get("GROUP_LINK", "https://t.me/ton_groupe")
+CREATOR = os.environ.get("CREATOR", "𝙼𝚁 𝙺𝙸𝙽𝙶 𝙺𝙰𝚈𝚂𝙴𝚄𝚁 𝚃𝙷𝙴 𝙶𝙻𝙸𝚃𝙲𝙷 𝙳𝙴𝚅")
+CHANNEL = os.environ.get("CHANNEL", "@PhenixGuy")          # @username de ta chaîn (le bot doit y être admin)
+GROUP = os.environ.get("GROUP", "@phenixchat")           # @username de ton groupe (le bot doit y être admin)
+CHANNEL_LINK = os.environ.get("CHANNEL_LINK", "https://t.me/PhenixGuy")
+GROUP_LINK = os.environ.get("GROUP_LINK", "https://t.me/phenixchat")
 
 # Paiement
 PAY_NUMBER = "+242065311655"
-PAY_NAME = os.environ.get("PAY_NAME", "TON NOM")            # nom du compte Mobile Money
+PAY_NAME = os.environ.get("PAY_NAME", "BERPAUL")            # nom du compte Mobile Money
 
 # Liens Chariow (optionnel) : colle un lien de paiement par offre, sinon laisse ""
 CHARIOW_LINKS = {"1s": "", "2s": "", "3s": "", "1m": "", "2m": "", "3m": ""}
