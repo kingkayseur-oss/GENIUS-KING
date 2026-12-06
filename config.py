@@ -8,10 +8,10 @@ BOT_TOKEN = os.environ.get("BOT_TOKEN", "COLLE_TON_TOKEN_BOTFATHER_ICI")
 # NVIDIA (nvapi-...), Mistral, OpenAI (sk-...). Pour forcer un site : "mistral:ta_cle", "groq:ta_cle"
 # Sur Render : variables API_KEY_1 ... API_KEY_6 (ou GEMINI_KEY_1..4 comme avant).
 API_KEYS = [
-    os.environ.get("API_KEY_1") or os.environ.get("GEMINI_KEY_1", "COLLE_TA_CLE_ICI"),
-    os.environ.get("API_KEY_2") or os.environ.get("GEMINI_KEY_2", ""),
-    os.environ.get("API_KEY_3") or os.environ.get("GEMINI_KEY_3", ""),
-    os.environ.get("API_KEY_4") or os.environ.get("GEMINI_KEY_4", ""),
+    os.environ.get("API_KEY_1") or os.environ.get("GEMINI_KEY_1", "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"),
+    os.environ.get("API_KEY_2") or os.environ.get("GEMINI_KEY_2", "https://obitotechapis.devs.surf/ai/gpt"),
+    os.environ.get("API_KEY_3") or os.environ.get("GEMINI_KEY_3", "https://obitotechapis.devs.surf/ai/claude"),
+    os.environ.get("API_KEY_4") or os.environ.get("GEMINI_KEY_4", "https://obitotechapis.devs.surf/ai/imagine?q=prompt"),
     os.environ.get("API_KEY_5", ""),
     os.environ.get("API_KEY_6", ""),
 ]
