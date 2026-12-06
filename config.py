@@ -1,6 +1,6 @@
 # ===================== GENIUS KING : CONFIGURATION =====================
 import os
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "COLLE_TON_TOKEN_BOTFATHER_ICI")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "9146320499:AAFruYfDPQmK0Wu1KBNXnzl63EgcIF8jW1w")
 
 # Clés API Google AI Studio (le bot essaie la 1ère, puis passe à la suivante si erreur/quota)
 # Mets ici N'IMPORTE QUELLES clés (le bot reconnaît le site tout seul) :
